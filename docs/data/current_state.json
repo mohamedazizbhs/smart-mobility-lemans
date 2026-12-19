@@ -1,67 +1,37 @@
 {
-  "generated_at": "2026-12-18T20:50:20Z",
-  "network_avg_delay_s": 86.6,
-  "n_routes_reporting": 6,
+  "generated_at": "2026-12-19T00:11:26Z",
+  "network_avg_delay_s": 347.1,
+  "n_routes_reporting": 3,
   "routes": [
     {
       "route_id": "7",
-      "n_trips_observed": 4,
-      "n_stop_updates": 72,
+      "n_trips_observed": 1,
+      "n_stop_updates": 24,
       "n_skipped": 16,
-      "avg_delay_s": 355.6,
+      "avg_delay_s": 1102.0,
       "max_delay_s": 1240,
-      "snapshot_ts": 1797627020,
+      "snapshot_ts": 1797639086,
       "route_name": "7"
     },
     {
-      "route_id": "5",
-      "n_trips_observed": 7,
-      "n_stop_updates": 192,
-      "n_skipped": 27,
-      "avg_delay_s": 236.8,
-      "max_delay_s": 748,
-      "snapshot_ts": 1797627020,
-      "route_name": "5"
-    },
-    {
-      "route_id": "C4",
-      "n_trips_observed": 10,
-      "n_stop_updates": 304,
-      "n_skipped": 0,
-      "avg_delay_s": -6.6,
-      "max_delay_s": 173,
-      "snapshot_ts": 1797627020,
-      "route_name": "C4"
-    },
-    {
       "route_id": "T1",
-      "n_trips_observed": 15,
-      "n_stop_updates": 360,
+      "n_trips_observed": 2,
+      "n_stop_updates": 48,
       "n_skipped": 0,
-      "avg_delay_s": -17.1,
-      "max_delay_s": 90,
-      "snapshot_ts": 1797627020,
+      "avg_delay_s": 19.8,
+      "max_delay_s": 60,
+      "snapshot_ts": 1797639086,
       "route_name": "T1"
     },
     {
       "route_id": "T2",
-      "n_trips_observed": 13,
-      "n_stop_updates": 234,
+      "n_trips_observed": 1,
+      "n_stop_updates": 18,
       "n_skipped": 0,
-      "avg_delay_s": -22.8,
-      "max_delay_s": 115,
-      "snapshot_ts": 1797627020,
+      "avg_delay_s": -80.4,
+      "max_delay_s": -18,
+      "snapshot_ts": 1797639086,
       "route_name": "T2"
-    },
-    {
-      "route_id": "T3",
-      "n_trips_observed": 9,
-      "n_stop_updates": 126,
-      "n_skipped": 0,
-      "avg_delay_s": -26.2,
-      "max_delay_s": 18,
-      "snapshot_ts": 1797627020,
-      "route_name": "T3"
     }
   ],
   "alerts": []
