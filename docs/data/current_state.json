@@ -1,156 +1,46 @@
 {
-  "generated_at": "2026-12-20T17:48:12Z",
-  "network_avg_delay_s": 59.2,
-  "n_routes_reporting": 16,
+  "generated_at": "2026-12-20T21:17:02Z",
+  "network_avg_delay_s": -28.1,
+  "n_routes_reporting": 5,
   "routes": [
     {
-      "route_id": "20",
-      "n_trips_observed": 1,
-      "n_stop_updates": 29,
-      "n_skipped": 0,
-      "avg_delay_s": 258.2,
-      "max_delay_s": 329,
-      "snapshot_ts": 1797788892,
-      "route_name": "20"
-    },
-    {
-      "route_id": "6",
-      "n_trips_observed": 3,
-      "n_stop_updates": 67,
-      "n_skipped": 0,
-      "avg_delay_s": 256.2,
-      "max_delay_s": 632,
-      "snapshot_ts": 1797788892,
-      "route_name": "6"
-    },
-    {
-      "route_id": "8",
-      "n_trips_observed": 4,
-      "n_stop_updates": 149,
-      "n_skipped": 0,
-      "avg_delay_s": 200.9,
-      "max_delay_s": 674,
-      "snapshot_ts": 1797788892,
-      "route_name": "8"
-    },
-    {
-      "route_id": "T1",
-      "n_trips_observed": 14,
-      "n_stop_updates": 318,
-      "n_skipped": 0,
-      "avg_delay_s": 161.0,
-      "max_delay_s": 2340,
-      "snapshot_ts": 1797788892,
-      "route_name": "T1"
-    },
-    {
-      "route_id": "14",
-      "n_trips_observed": 2,
-      "n_stop_updates": 50,
-      "n_skipped": 0,
-      "avg_delay_s": 115.9,
-      "max_delay_s": 465,
-      "snapshot_ts": 1797788892,
-      "route_name": "14"
-    },
-    {
-      "route_id": "7",
-      "n_trips_observed": 4,
-      "n_stop_updates": 96,
-      "n_skipped": 0,
-      "avg_delay_s": 90.9,
-      "max_delay_s": 434,
-      "snapshot_ts": 1797788892,
-      "route_name": "7"
-    },
-    {
-      "route_id": "5",
-      "n_trips_observed": 6,
-      "n_stop_updates": 165,
-      "n_skipped": 6,
-      "avg_delay_s": 8.9,
-      "max_delay_s": 203,
-      "snapshot_ts": 1797788892,
-      "route_name": "5"
-    },
-    {
-      "route_id": "21",
-      "n_trips_observed": 2,
-      "n_stop_updates": 43,
-      "n_skipped": 1,
-      "avg_delay_s": 3.4,
-      "max_delay_s": 71,
-      "snapshot_ts": 1797788892,
-      "route_name": "21"
-    },
-    {
-      "route_id": "16",
-      "n_trips_observed": 3,
-      "n_stop_updates": 77,
-      "n_skipped": 0,
-      "avg_delay_s": 0.0,
-      "max_delay_s": 47,
-      "snapshot_ts": 1797788892,
-      "route_name": "16"
-    },
-    {
-      "route_id": "10A",
-      "n_trips_observed": 2,
-      "n_stop_updates": 78,
-      "n_skipped": 0,
-      "avg_delay_s": -5.2,
-      "max_delay_s": 49,
-      "snapshot_ts": 1797788892,
-      "route_name": "10A"
-    },
-    {
-      "route_id": "25",
-      "n_trips_observed": 2,
-      "n_stop_updates": 47,
-      "n_skipped": 0,
-      "avg_delay_s": -16.6,
-      "max_delay_s": 0,
-      "snapshot_ts": 1797788892,
-      "route_name": "25"
-    },
-    {
       "route_id": "C4",
-      "n_trips_observed": 6,
-      "n_stop_updates": 177,
+      "n_trips_observed": 2,
+      "n_stop_updates": 59,
       "n_skipped": 0,
-      "avg_delay_s": -18.0,
-      "max_delay_s": 45,
-      "snapshot_ts": 1797788892,
+      "avg_delay_s": -9.3,
+      "max_delay_s": 150,
+      "snapshot_ts": 1797801422,
       "route_name": "C4"
     },
     {
-      "route_id": "10B",
+      "route_id": "5",
       "n_trips_observed": 2,
-      "n_stop_updates": 76,
-      "n_skipped": 0,
-      "avg_delay_s": -18.2,
-      "max_delay_s": 25,
-      "snapshot_ts": 1797788892,
-      "route_name": "10B"
+      "n_stop_updates": 54,
+      "n_skipped": 1,
+      "avg_delay_s": -15.4,
+      "max_delay_s": 166,
+      "snapshot_ts": 1797801422,
+      "route_name": "5"
     },
     {
-      "route_id": "12",
-      "n_trips_observed": 2,
-      "n_stop_updates": 45,
+      "route_id": "T1",
+      "n_trips_observed": 11,
+      "n_stop_updates": 264,
       "n_skipped": 0,
-      "avg_delay_s": -18.3,
-      "max_delay_s": 48,
-      "snapshot_ts": 1797788892,
-      "route_name": "12"
+      "avg_delay_s": -22.6,
+      "max_delay_s": 123,
+      "snapshot_ts": 1797801422,
+      "route_name": "T1"
     },
     {
       "route_id": "T2",
-      "n_trips_observed": 14,
-      "n_stop_updates": 252,
+      "n_trips_observed": 10,
+      "n_stop_updates": 180,
       "n_skipped": 0,
-      "avg_delay_s": -25.8,
-      "max_delay_s": 215,
-      "snapshot_ts": 1797788892,
+      "avg_delay_s": -39.8,
+      "max_delay_s": 50,
+      "snapshot_ts": 1797801422,
       "route_name": "T2"
     },
     {
@@ -158,9 +48,9 @@
       "n_trips_observed": 6,
       "n_stop_updates": 84,
       "n_skipped": 0,
-      "avg_delay_s": -46.2,
-      "max_delay_s": 78,
-      "snapshot_ts": 1797788892,
+      "avg_delay_s": -53.5,
+      "max_delay_s": 63,
+      "snapshot_ts": 1797801422,
       "route_name": "T3"
     }
   ],
